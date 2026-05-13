@@ -4298,17 +4298,17 @@ textarea.error-border {
 .mistakes__card:hover .mistakes__card-icon--2 {
    -webkit-transition: all 0.8s ease 0s;
    transition: all 0.8s ease 0s;
-   background: url(../../img/mistakes/icons/2-b.svg) 0 0 no-repeat;
+   background: url(../img/mistakes/icons/2-b.svg) 0 0 no-repeat;
 }
 .mistakes__card:hover .mistakes__card-icon--3 {
    -webkit-transition: all 0.8s ease 0s;
    transition: all 0.8s ease 0s;
-   background: url(../../img/mistakes/icons/3-b.svg) 0 0 no-repeat;
+   background: url(../img/mistakes/icons/3-b.svg) 0 0 no-repeat;
 }
 .mistakes__card:hover .mistakes__card-icon--4 {
    -webkit-transition: all 0.8s ease 0s;
    transition: all 0.8s ease 0s;
-   background: url(../../img/mistakes/icons/4-b.svg) 0 0 no-repeat;
+   background: url(../img/mistakes/icons/4-b.svg) 0 0 no-repeat;
 }
 .mistakes__card-icon {
    width: 60px;
@@ -4319,10 +4319,10 @@ textarea.error-border {
 .mistakes__card-icon--1 {
    -webkit-transition: all 0.8s ease 0s;
    transition: all 0.8s ease 0s;
-   background: url(../../img/mistakes/icons/1.svg) 0 0 no-repeat;
+   background: url(../img/mistakes/icons/1.svg) 0 0 no-repeat;
 }
 .mistakes__card-icon--2 {
-   background: url(../../img/mistakes/icons/2.svg) 0 0 no-repeat;
+   background: url(../img/mistakes/icons/2.svg) 0 0 no-repeat;
 }
 .mistakes__card-icon--2,
 .mistakes__card-icon--3,
@@ -4331,10 +4331,10 @@ textarea.error-border {
    transition: all 0.8s ease 0s;
 }
 .mistakes__card-icon--3 {
-   background: url(../../img/mistakes/icons/3.svg) 0 0 no-repeat;
+   background: url(../img/mistakes/icons/3.svg) 0 0 no-repeat;
 }
 .mistakes__card-icon--4 {
-   background: url(../../img/mistakes/icons/4.svg) 0 0 no-repeat;
+   background: url(../img/mistakes/icons/4.svg) 0 0 no-repeat;
 }
 .mistakes__card-title {
    font-family: Playfair Display;
