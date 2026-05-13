@@ -2903,13 +2903,13 @@ textarea.error-border {
    background: url(../img/fullscreen/icons/free.svg) center center/contain no-repeat;
 }
 .fullscreen__item:nth-child(2)::before {
-   background: url(../../img/fullscreen/icons/best-price.svg) center center/contain no-repeat;
+   background: url(../img/fullscreen/icons/best-price.svg) center center/contain no-repeat;
 }
 .fullscreen__item:nth-child(3)::before {
-   background: url(../../img/fullscreen/icons/period.svg) center center/contain no-repeat;
+   background: url(../img/fullscreen/icons/period.svg) center center/contain no-repeat;
 }
 .fullscreen__item:nth-child(4)::before {
-   background: url(../../img/fullscreen/icons/garanty.svg) center center/contain no-repeat;
+   background: url(../img/fullscreen/icons/garanty.svg) center center/contain no-repeat;
 }
 .fullscreen__button {
    display: inline-block;
